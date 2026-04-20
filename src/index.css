@@ -1,0 +1,5 @@
+/* Baseline only — page styles live in SparkAISalesPage.css */
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="">
+  <defs>
+    <linearGradient id="canvas" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#637cf9"/>
+    </linearGradient>
+    <filter id="s" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <!-- Window chrome -->
+  <rect width="1200" height="52" fill="#0f172a"/>
+  <circle cx="28" cy="26" r="7" fill="#64748b"/>
+  <circle cx="52" cy="26" r="7" fill="#64748b"/>
+  <circle cx="76" cy="26" r="7" fill="#64748b"/>
+  <rect x="120" y="14" width="520" height="24" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <rect x="132" y="20" width="200" height="12" rx="3" fill="#334155" opacity="0.9"/>
+
+  <!-- App canvas -->
+  <rect y="52" width="1200" height="623" fill="url(#canvas)"/>
+  <rect y="52" width="1200" height="623" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Sidebar -->
+  <rect x="0" y="52" width="200" height="623" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="24" y="80" width="100" height="10" rx="2" fill="#6366f1" opacity="0.9"/>
+  <rect x="24" y="104" width="120" height="8" rx="2" fill="#cbd5e1"/>
+  <rect x="24" y="124" width="108" height="8" rx="2" fill="#e2e8f0"/>
+  <rect x="24" y="152" width="152" height="36" rx="8" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+  <rect x="24" y="204" width="152" height="36" rx="8" fill="#f8fafc"/>
+  <rect x="24" y="256" width="152" height="36" rx="8" fill="#f8fafc"/>
+
+  <!-- Main header -->
+  <rect x="216" y="72" width="960" height="56" rx="10" fill="#ffffff" stroke="#e2e8f0" filter="url(#s)"/>
+  <rect x="236" y="88" width="160" height="14" rx="3" fill="#0f172a"/>
+  <rect x="1000" y="86" width="120" height="28" rx="8" fill="url(#bar)"/>
+
+  <!-- KPI row -->
+  <rect x="216" y="144" width="304" height="96" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="236" y="164" width="72" height="10" rx="2" fill="#94a3b8"/>
+  <rect x="236" y="186" width="120" height="22" rx="4" fill="#0f172a"/>
+  <rect x="532" y="144" width="304" height="96" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="552" y="164" width="72" height="10" rx="2" fill="#94a3b8"/>
+  <rect x="552" y="186" width="100" height="22" rx="4" fill="#0f172a"/>
+  <rect x="848" y="144" width="328" height="96" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="868" y="164" width="72" height="10" rx="2" fill="#94a3b8"/>
+  <rect x="868" y="186" width="80" height="22" rx="4" fill="#0f172a"/>
+
+  <!-- Chart card -->
+  <rect x="216" y="256" width="960" height="280" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="240" y="284" width="100" height="12" rx="2" fill="#334155"/>
+  <rect x="1048" y="284" width="104" height="28" rx="6" fill="#f1f5f9" stroke="#e2e8f0"/>
+  <!-- Chart area -->
+  <rect x="240" y="324" width="912" height="176" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <path
+    d="M268 452 L360 400 L440 418 L520 360 L620 390 L720 340 L820 368 L920 320 L1020 348 L1124 310"
+    fill="none"
+    stroke="url(#bar)"
+    stroke-width="3.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M268 452 L360 400 L440 418 L520 360 L620 390 L720 340 L820 368 L920 320 L1020 348 L1124 310 L1124 452 L268 452 Z"
+    fill="url(#bar)"
+    opacity="0.12"
+  />
+
+  <!-- Table strip -->
+  <rect x="216" y="552" width="960" height="99" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="240" y="576" width="880" height="1" fill="#e2e8f0"/>
+  <rect x="240" y="592" width="200" height="10" rx="2" fill="#cbd5e1"/>
+  <rect x="240" y="614" width="160" height="10" rx="2" fill="#e2e8f0"/>
+  <rect x="520" y="592" width="120" height="10" rx="2" fill="#cbd5e1"/>
+  <rect x="800" y="592" width="88" height="10" rx="2" fill="#22c55e" opacity="0.85"/>
+</svg>
